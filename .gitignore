@@ -1,0 +1,11 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore OneDrive sync files
+~*
+
+# Node / Python / IDE folders (if any)
+node_modules/
+venv/
+*.log
